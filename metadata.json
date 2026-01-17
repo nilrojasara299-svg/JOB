@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Sarkari Yojana & Jobs",
+  "description": "A comprehensive portal for Gujarat government schemes, live job updates, and educational resources with an integrated AI chatbot.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
